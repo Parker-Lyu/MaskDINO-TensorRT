@@ -31,6 +31,9 @@
 
 [MaskDINO 官方实现](https://github.com/IDEA-Research/MaskDINO) · [实验环境与数据](docs/experiment-environment.zh-CN.md)
 
+> **想自己搭建一条 TensorRT 推理流水线？** [Learn TensorRT](https://github.com/Parker-Lyu/Learn-TensorRT/blob/main/docs/README.zh-CN.md)
+> 是一门 C++17 实践课程，带你从 YOLOv8 入手，构建推理流水线、验证输出，并用 CUDA 和 Nsight 做性能分析与优化。
+
 ## 工程亮点（Engineering Highlights）
 
 1. **端到端 C++/CUDA 异步流水线与同步消除（Stage 3–5）：** 

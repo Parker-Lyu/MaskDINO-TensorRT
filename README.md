@@ -31,6 +31,10 @@
 
 [Official MaskDINO implementation](https://github.com/IDEA-Research/MaskDINO) · [Experiment environment and data](docs/experiment-environment.md)
 
+> **Want to build your own TensorRT inference pipeline?** [Learn TensorRT](https://github.com/Parker-Lyu/Learn-TensorRT)
+> is a hands-on C++17 course that walks you through building a YOLOv8 inference pipeline, validating
+> its outputs, and profiling and optimizing it with CUDA and Nsight.
+
 ## Engineering Highlights
 
 1. **End-to-end C++/CUDA asynchronous pipeline and sync elimination (Stages 3–5).**
